@@ -1,0 +1,11 @@
+### Q: My Antivirus is getting angry about XIVLauncher and its addons - why?
+XIVLauncher uses injection to access the main FFXIV process for in-game features and Rich Presence. This can cause false positives for some antivirus programs. Please add any needed exclusions if you want to use these features or disable them.
+<hr>
+
+### Q: Should I really put my login details into this?
+Of course, this is your decision - however, I'm doing my best to stay transparent and make this launcher the most secure. Feel free to browse the source code and build it yourself!
+<hr>
+
+### Q: I'm getting a 5003 lobby authentification error when logging in - how can I fix this?
+Please make sure the check box "Enable experimental UID cache" is *not* ticked in the Settings->About tab.
+<hr>
