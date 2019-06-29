@@ -1,3 +1,7 @@
+### Q: The launcher always starts the game and doesn't let me go into the settings - how can I disable Auto-Login?
+To disable Auto-Login, please hold the shift key on your keyboard while starting the launcher.
+<hr>
+
 ### Q: My Antivirus is getting angry about XIVLauncher and its addons - why?
 XIVLauncher uses injection to access the main FFXIV process for in-game features and Rich Presence. This can cause false positives for some antivirus programs. Please add any needed exclusions if you want to use these features or disable them.
 <hr>
