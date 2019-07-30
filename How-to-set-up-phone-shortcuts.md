@@ -7,7 +7,7 @@ On the OTP input screen, it's possible to log in automatically by accessing the 
 ## Initial settings
 When launching your game with OTP, make sure to allow XIVLauncher to communicate past your Windows firewall.
 
-![option1_view](https://roy-n-roy.github.io/FFXIVOtpLinker/options_addons.png)  
+![firewall](https://raw.githubusercontent.com/goaaats/FFXIVQuickLauncher/master/images/firewall.png)  
 
 ## Phone settings
 ### iOS
