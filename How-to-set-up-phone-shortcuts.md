@@ -2,7 +2,7 @@
 ( [日本語版READMEはこちら](How-to-set-up-phone-shortcuts-jp) )
 
 On the OTP input screen, it's possible to log in automatically by accessing the URL below with the IP of your computer and the OTP you want to use with your account
-`http://[Your PC Address]:1050/ffxivlancher/[one-time password]`
+`http://[Your PC Address]:4646/ffxivlauncher/[one-time password]`
 
 ## Initial settings
 When launching your game with OTP, make sure to allow XIVLauncher to communicate past your Windows firewall.
