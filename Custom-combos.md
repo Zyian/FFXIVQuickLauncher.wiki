@@ -35,7 +35,7 @@ Replace Full Thrust with its combo chain
 
 
 
-## 32
+## Dark Knight
 
 
 
@@ -63,7 +63,7 @@ Replace Stalwart Soul with its combo chain
 
 
 
-## 19
+## Paladin
 
 
 
@@ -329,50 +329,6 @@ Play your Astrologian Cards on Draw.
 
 
 
-## Summoner
-
-
-
-### Dreadwyrm Combiner
-
-Now comes with Dreadwyrm Trance, Deathflare, Summon Bahamut, Enkindle Bahamut, FBT, and Enkindle Phoenix.
-
-
-
-
-
-
-
-
-
-***
-
-
-
-
-
-## Scholar
-
-
-
-### Seraph Fey Blessing/Consolation
-
-Change Fey Blessing into Consolation when Seraph is out.
-
-
-
-
-
-
-
-
-
-***
-
-
-
-
-
 ## Dancer
 
 
@@ -419,7 +375,7 @@ Fountain changes into Fountain combo, prioritizing procs over combo, and Fountai
 
 
 
-## 24
+## White Mage
 
 
 
@@ -447,8 +403,13 @@ Replaces Afflatus Rapture with Afflatus Misery when Misery is ready to be used.
 
 
 
-## 28
+## Scholar
 
+
+
+### Seraph Fey Blessing/Consolation
+
+Change Fey Blessing into Consolation when Seraph is out.
 
 
 ### ED Aetherflow
@@ -469,7 +430,15 @@ Change Energy Drain into Aetherflow when you have no more Aetherflow stacks.
 
 
 
-## 27
+## Summoner
+
+
+
+
+
+### Dreadwyrm Combiner
+
+Now comes with Dreadwyrm Trance, Deathflare, Summon Bahamut, Enkindle Bahamut, FBT, and Enkindle Phoenix.
 
 
 
@@ -531,7 +500,7 @@ Replaces Heavy Shot/Burst Shot with Straight Shot/Refulgent Arrow when procced.
 
 
 
-## 20
+## Monk
 
 
 
